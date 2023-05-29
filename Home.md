@@ -8,7 +8,24 @@
 
 ## Hardware description
 
+### Power Supply
+
+The whole thing is charged with an external power supply. My Power
+Supply is a 5V/4A switching type, where I have replaced the output by
+4 plugs that can charge 4 items in parallel. On the inside, the
+external power is connected to a small board based on the TC4056
+chip-set[^1] that handles the charging of a single LiPO cell
+inside. The output voltage is about 4.5V, depending on the charging
+state.
+
+This supply is routed via a switch to a voltage regulation around an MCP1702-3302[^2]. 
+
+
+
 ## ESP32 Software description
 
 ## Web-Software description
 
+[^1]: Berrybase order code is CHB-O-LIT1A
+
+[^2]: https://www.reichelt.com/de/de/ldo-regler-fest-3-3-v-to-92-mcp-1702-3302-p90114.html?r=1
