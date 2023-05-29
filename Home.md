@@ -28,4 +28,4 @@ This supply is routed via a switch to a voltage regulation around an MCP1702-330
 
 [^1]: Berrybase order code is CHB-O-LIT1A
 
-[^2]: https://www.reichelt.com/de/de/ldo-regler-fest-3-3-v-to-92-mcp-1702-3302-p90114.html?r=1
+[^2]: Reichelt: https://www.reichelt.com/de/de/ldo-regler-fest-3-3-v-to-92-mcp-1702-3302-p90114.html?r=1
