@@ -23,7 +23,7 @@ MCP1702-3302[^2]. On the VO-pin there are a 1000µF and a 100nF
 condensator, according to the Espressif guidelines. I am not sure if
 there should be an additional on the non-regulated side, because that
 also feeds the NeoPixel ring.
-![Power Supply](/images/PS.png)
+[[/images/PS.png|Power Supply]]
 
 
 ## ESP32 Software description
