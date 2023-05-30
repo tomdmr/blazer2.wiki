@@ -18,7 +18,11 @@ chip-set[^1] that handles the charging of a single LiPO cell
 inside. The output voltage is about 4.5V, depending on the charging
 state.
 
-This supply is routed via a switch to a voltage regulation around an MCP1702-3302[^2]. 
+This supply is routed via a switch to a voltage regulation around an
+MCP1702-3302[^2]. On the VO-pin there are a 1000µF and a 100nF
+condensator, according to the Espressif guidelines. I am not sure if
+there should be an additional on the non-regulated side, because that
+also feeds the NeoPixel ring.
 
 
 
