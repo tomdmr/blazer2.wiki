@@ -28,6 +28,12 @@ also feeds the NeoPixel ring.
 
 ## ESP32 Software description
 
+### WiFi Subsystem
+### OTA
+### Web-Server
+### WebSocket-Server
+### UDP-Debugging
+
 ## Web-Software description
 
 [^1]: Berrybase order code is CHB-O-LIT1A
