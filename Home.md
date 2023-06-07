@@ -8,6 +8,10 @@
 
 ## Hardware description
 
+Overall image:
+
+[[/images/pod.jpg|Completed hardware]]
+
 ### Power Supply
 
 The whole thing is charged with an external power supply. My Power
