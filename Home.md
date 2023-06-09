@@ -33,6 +33,29 @@ also feeds the NeoPixel ring.
 ## ESP32 Software description
 
 ### WiFi Subsystem
+
+The WiFi system has evolved from being started in AP and STA mode to
+simply using WiFiMulti. In the old version you could access the device
+from AP-mode, use a config web-page for setting SSID and password, and
+then swith to this network. I thought it was a good idea, but it is
+not convenient when you need to switch 4 devices in the gym.
+
+This is why I came up with the config file. For me this is useful,
+because I need the devices at two locations. But maybe I come up with
+something better.
+
+The code is in `src/main.cpp#tryConnectWifi()`. It sets the device to
+a clean state. There are hints on the web that the `setHostName` has
+to be early in the code. `persistent(false)` is given to prevent
+writing SSID and password into FLASH. 
+
+Then the sequence for connection via WiFiMulti is started. I still
+wonder what a good error handling would be. Maybe resetting everything
+and here fallback to only `AP_MODE`. Hmm.
+
+Last thing is is fireing up `mDNS` to advertise the web-server und the
+debug-port. The debug facility is used to find peers on the network.
+
 ### OTA
 ### Web-Server
 ### WebSocket-Server
